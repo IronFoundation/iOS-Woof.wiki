@@ -6,7 +6,7 @@ The daily standup is **every weekday (Monday, Wednesday, Friday) at 10.30 A.M.**
 To access the meeting, please contact TL.
 
 
-#### [Sprint planning](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint's-log).
+#### [Sprint planning](https://github.com/IronFoundation/iOS-Woof/wiki/Sprint-log)
 
 The sprint planning is **every second Monday at 10.30 A.M. (GTM+3)**. 
 
